@@ -25,7 +25,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;700;900&family=Assistant:wght@300;400;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=9" />
+  <link rel="stylesheet" href="css/styles.css?v=10" />
 </head>
 <body>
 
@@ -38,7 +38,7 @@
   <a href="index.html" class="back-btn">
     ← חזור לדף הבית
   </a>
-  <span class="games-page-title">כל המשחקים</span>
+  <h1 class="games-page-title">כל המשחקים</h1>
 </div>
 
 <!-- Search & Filter -->
@@ -71,6 +71,7 @@
       </div>
       <div class="game-name">מילמילה 🟩</div>
       <div class="game-desc">וורדל בעברית! נחשו את המילה הסודית תוך 6 ניסיונות. משחק מילים יומי מקסים שמאתגר את כל יודעי השפה העברית.</div>
+      <a href="/games/milmila" class="game-more">על המשחק והחוקים<span class="sr-only"> של מילמילה</span></a>
       <a href="https://play.google.com/store/apps/details?id=io.lotemangames.com.unity.template.mobile2D&hl=he" target="_blank" class="game-link">
         הורד מ-Google Play
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
@@ -78,7 +79,7 @@
     </div>
   </div>
 
-  <div class="game-card game-card-krillion reveal" data-platform="web" data-name="קריליון krillion טריוויה יומי">
+  <div class="game-card game-card-krillion reveal" data-platform="web android" data-name="קריליון kriliyon טריוויה יומי">
     <div class="game-thumb game-thumb-krillion">
       <div class="krillion-pattern"></div>
       <div class="game-icon-large">🤿</div>
@@ -86,14 +87,21 @@
     <div class="game-body">
       <div class="game-platform">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-        אתר אינטרנט
+        אתר + אנדרואיד
       </div>
       <div class="game-name">קריליון 🤿</div>
       <div class="game-desc">טריוויה יומית בעברית! 7 שאלות בכל יום, 25 שניות לכל תשובה, ולא מספיק לענות נכון: צריך לענות נדיר. ככל שהתשובה נדירה יותר, הצלילה עמוקה יותר.</div>
-      <a href="https://krillionhebrew.loteman.com/" target="_blank" class="game-link">
-        שחק עכשיו
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
-      </a>
+      <a href="/games/kriliyon" class="game-more">על המשחק והחוקים<span class="sr-only"> של קריליון</span></a>
+      <div class="game-links">
+        <a href="https://krillionhebrew.loteman.com/" target="_blank" rel="noopener" class="game-link">
+          שחק עכשיו
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.lotemangames.krillionhebrew" target="_blank" rel="noopener" class="game-link game-link-alt">
+          Google Play
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+      </div>
     </div>
   </div>
 
@@ -109,6 +117,7 @@
       </div>
       <div class="game-name">ChessBits ♟</div>
       <div class="game-desc">מיני-משחקי שחמט מגניבים! וריאציות יצירתיות ומאתגרות של שחמט קלאסי. מושלם לשחקנים חדשים וותיקים כאחד.</div>
+      <a href="/games/chessbits" class="game-more">על המשחק והחוקים<span class="sr-only"> של ChessBits</span></a>
       <a href="https://chessbits.loteman.com/" target="_blank" class="game-link">
         שחק עכשיו
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
@@ -127,7 +136,8 @@
         אתר אינטרנט
       </div>
       <div class="game-name">Play Cards ♠️</div>
-      <div class="game-desc">משחקי קלפים עם חברים בזמן אמת, ישר מהטלפון: שיטהד, יניב, קמביו ונשיא. פותחים חדר, משתפים קוד, משחקים. בלי חשבון ובלי התקנה, ואפשר גם נגד בוטים.</div>
+      <div class="game-desc">שמונה משחקי קלפים עם חברים בזמן אמת, ישר מהטלפון: שיטהד, יניב, קמביו ועוד. פותחים חדר, משתפים קוד, משחקים. בלי חשבון ובלי התקנה, ואפשר גם נגד בוטים.</div>
+      <a href="/games/play-cards" class="game-more">על המשחק והחוקים<span class="sr-only"> של Play Cards</span></a>
       <a href="https://cards.loteman.com/" target="_blank" class="game-link">
         שחק עכשיו
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
@@ -147,6 +157,7 @@
       </div>
       <div class="game-name">המתחזה 🕵️</div>
       <div class="game-desc">משחק חברתי עם חברים! לכולם יש מילה משותפת חוץ מהמתחזה. דברו, רמזו ונסו לחשוף מי מבין הקבוצה לא יודע את המילה.</div>
+      <a href="/games/imposter" class="game-more">על המשחק והחוקים<span class="sr-only"> של המתחזה</span></a>
       <a href="https://imposter.loteman.com/" target="_blank" class="game-link">
         שחק עכשיו
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
@@ -166,6 +177,7 @@
       </div>
       <div class="game-name">נחש ת'מילה 🗣️</div>
       <div class="game-desc">משחק מילים תחרותי לקבוצות! הסבירו מילים לחברי הקבוצה שלכם בזמן מוגבל ואספו נקודות. מי יגיע ראשון ליעד?</div>
+      <a href="/games/guessword" class="game-more">על המשחק והחוקים<span class="sr-only"> של נחש ת'מילה</span></a>
       <a href="https://guessword.loteman.com/" target="_blank" class="game-link">
         שחק עכשיו
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
@@ -185,6 +197,7 @@
       </div>
       <div class="game-name">חירטוטים 🤥</div>
       <div class="game-desc">רק תשובות שגויות (אבל הגיוניות) זוכות! ענו על שאלות עם תשובות לא נכונות שעדיין מתאימות לקטגוריה.</div>
+      <a href="/games/opposites" class="game-more">על המשחק והחוקים<span class="sr-only"> של חירטוטים</span></a>
       <a href="https://opposites.loteman.com/" target="_blank" class="game-link">
         שחק עכשיו
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
@@ -204,6 +217,7 @@
       </div>
       <div class="game-name">מה בקטגוריה? 🏷️</div>
       <div class="game-desc">השופט יודע את הקטגוריה הסודית — כולם מנסים לנחש אותה דרך דוגמאות. מי ינצח קודם — המנחשים או השופט?</div>
+      <a href="/games/categories" class="game-more">על המשחק והחוקים<span class="sr-only"> של מה בקטגוריה?</span></a>
       <a href="https://categories.loteman.com/" target="_blank" class="game-link">
         שחק עכשיו
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
@@ -226,6 +240,7 @@
 <footer>
   <span class="footer-copy">כל הזכויות שמורות · © <span id="year"></span> Loteman Games</span>
   <div class="footer-links">
+    <a href="/about" class="footer-link">אודות</a>
     <a href="privacy.html" class="footer-link">מדיניות פרטיות</a>
     <a href="accessibility.html" class="footer-link">הצהרת נגישות</a>
     <a href="mailto:lotemangames@gmail.com" class="footer-link">✉ צור קשר</a>
@@ -245,7 +260,7 @@
   function applyFilters() {
     let visible = 0;
     cards.forEach(card => {
-      const matchesFilter = currentFilter === 'all' || card.dataset.platform === currentFilter;
+      const matchesFilter = currentFilter === 'all' || card.dataset.platform.split(' ').includes(currentFilter);
       const searchTarget  = (card.dataset.name + ' ' + card.querySelector('.game-desc').textContent).toLowerCase();
       const matchesSearch = !currentSearch || searchTarget.includes(currentSearch);
       if (matchesFilter && matchesSearch) {
