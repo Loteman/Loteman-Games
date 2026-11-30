@@ -632,8 +632,10 @@
       color: rgba(245,245,240,0.3); font-size: 1rem; padding: 60px 0;
     }
     .games-page-footer {
+      display: grid; justify-content: center; gap: 16px;
       text-align: center; padding: 0 5vw 60px;
     }
+    .games-page-footer .cta-part { display: inline-block; }
 
     /* ---- RESPONSIVE ---- */
     @media (max-width: 768px) {
