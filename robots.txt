@@ -1,3 +1,5 @@
+# Content map for language-model readers: https://loteman.com/llms.txt
+# Markdown versions of every page: https://loteman.com/sitemap.md
 User-agent: *
 Allow: /
 

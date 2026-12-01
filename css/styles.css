@@ -764,6 +764,10 @@
       color: var(--white); margin: 40px 0 10px;
     }
     .gp-body h2:first-child { margin-top: 0; }
+    .gp-body h3 {
+      font-family: 'Heebo', sans-serif; font-size: 1.12rem; font-weight: 700; line-height: 1.5;
+      color: var(--white); margin: 22px 0 4px;
+    }
     .gp-body p, .gp-body ul, .gp-body ol { margin-bottom: 14px; }
     .gp-body ul, .gp-body ol { padding-inline-start: 24px; }
     .gp-body li { margin-bottom: 7px; }
